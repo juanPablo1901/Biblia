@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "1c29a2fa-351a-4912-925d-bccadb0065d8"
+      }
+    },
+    "android": {
+      "package": "com.juan15012.biblia"
+    }
+  }
+}

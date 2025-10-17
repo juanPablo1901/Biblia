@@ -1,0 +1,48 @@
+.inicio-section {
+  background: linear-gradient(180deg,  #381A00,  #D6D1B1);
+  padding: 50px 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.inicio-container {
+  max-width: 800px;
+  background: #D6D1B1;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.inicio-titulo {
+  color: #381A00;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.inicio-descripcion {
+  color: #444;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.inicio-subtitulo {
+  color: #222;
+  font-size: 1.4rem;
+  margin-top: 30px;
+}
+
+.inicio-texto {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 15px 0 25px;
+}
+
+.inicio-mensaje {
+  font-weight: bold;
+  color: #381A00;
+  font-size: 1.1rem;
+  margin-top: 15px;
+}

@@ -1,0 +1,83 @@
+.info-section {
+  padding: 30px;
+  text-align: center;
+  background-color:  #381A00;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.info-title {
+  font-size: 1.8rem;
+  color:  #8B4E23;
+  margin-bottom: 20px;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.info-table th,
+.info-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.info-table th {
+  background-color:  #8B4E23;
+  color: white;
+}
+
+.info-table tr:nth-child(even) {
+  background-color:  #8B4E23;
+}
+
+.info-table tr:hover {
+  background-color: #e8f0fe;
+  transition: 0.3s;
+}
+
+.info-table td{
+    color: black;
+}
+
+.info-foto img {
+    width: 150px;
+    height: 150px;
+    padding: 2rem;
+    border-radius: 2px;
+}
+
+.info-section h2 {
+  text-align: center;
+  color: #8B4E23;
+  margin-bottom: 20px;
+}
+
+.info-table-2{
+  margin-top: 20px;
+}
+
+.tabla-horizontal {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.tabla-horizontal th {
+  text-align: right;
+  padding-right: 10px;
+  color:  #8B4E23;
+}
+
+.github-link {
+  color:  #8B4E23;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.github-link:hover {
+  color:  #F3EFF5;
+}
